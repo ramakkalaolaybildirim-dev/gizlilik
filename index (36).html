@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İsgScanner — Gizlilik Politikası</title>
+<meta name="description" content="İsgScanner İSG Belge Tarayıcı uygulamasının gizlilik politikası. Veriler cihazda işlenir, üçüncü taraflarla paylaşılmaz.">
+<style>
+  :root{
+    --lacivert:#123a63; --mavi:#1c6fb8; --acik:#f4f7fa; --cizgi:#dbe4ee;
+    --metin:#1e2733; --soluk:#5b6b7c; --yesil:#1f7a4d;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--acik); color:var(--metin);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  header{background:linear-gradient(135deg,var(--lacivert),var(--mavi)); color:#fff; padding:40px 20px 34px}
+  .sar{max-width:820px; margin:0 auto}
+  .rozet{display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:5px 13px; font-size:13px; font-weight:600; margin-bottom:16px}
+  header h1{margin:0 0 8px; font-size:29px; line-height:1.25; letter-spacing:-.3px}
+  header p{margin:0; opacity:.9; font-size:15px}
+  main{max-width:820px; margin:-18px auto 0; padding:0 20px 60px}
+  .kart{background:#fff; border:1px solid var(--cizgi); border-radius:14px; padding:26px 28px; margin-bottom:18px;
+    box-shadow:0 1px 2px rgba(18,58,99,.05)}
+  .ozet{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:18px 0 4px}
+  .ozet div{background:#eef6ff; border:1px solid #d3e6fb; border-radius:10px; padding:12px 14px; font-size:14px}
+  .ozet b{display:block; color:var(--lacivert); font-size:13px; text-transform:uppercase; letter-spacing:.4px; margin-bottom:3px}
+  h2{font-size:20px; color:var(--lacivert); margin:34px 0 10px; padding-top:14px; border-top:1px solid var(--cizgi)}
+  .kart h2:first-child{margin-top:0; padding-top:0; border-top:0}
+  h3{font-size:16px; margin:20px 0 6px}
+  p{margin:10px 0}
+  ul{margin:10px 0; padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; display:block; overflow-x:auto}
+  th,td{text-align:left; padding:10px 12px; border-bottom:1px solid var(--cizgi); vertical-align:top}
+  th{background:#f0f4f9; color:var(--lacivert); font-size:13px; text-transform:uppercase; letter-spacing:.3px}
+  tr:last-child td{border-bottom:0}
+  .kutu{background:#f0fbf5; border-left:4px solid var(--yesil); border-radius:8px; padding:14px 16px; margin:16px 0; font-size:15px}
+  .uyari{background:#fff8ec; border-left:4px solid #d68b00; border-radius:8px; padding:14px 16px; margin:16px 0; font-size:15px}
+  .kunye{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px 24px; font-size:15px; margin-top:6px}
+  .kunye span{color:var(--soluk); font-size:13px; display:block}
+  a{color:var(--mavi)}
+  code{background:#eef2f6; padding:2px 6px; border-radius:5px; font-size:13.5px}
+  footer{text-align:center; color:var(--soluk); font-size:13px; padding:0 20px 40px}
+  .doldur{background:#fff2f2; border:1px dashed #e08b8b; color:#a12626; padding:1px 5px; border-radius:4px; font-weight:600}
+  @media (max-width:520px){
+    header{padding:30px 18px 26px} header h1{font-size:23px}
+    .kart{padding:20px 18px} main{padding:0 14px 44px}
+    table{font-size:13px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sar">
+    <div class="rozet">🔒 Gizlilik Politikası</div>
+    <h1>İsgScanner — İSG Belge Tarayıcı</h1>
+    <p>Son güncelleme: <strong>27 Kasım 2026</strong> · Paket adı: <code style="background:rgba(255,255,255,.18);color:#fff">com.firmaadi.isg_scanner</code></p>
+  </div>
+</header>
+
+<main>
+
+  <section class="kart">
+    <h2>Özet</h2>
+    <p>İsgScanner belgelerinizi <strong>cihazınızda</strong> tarar, metni cihazda okur (OCR) ve yalnızca <strong>sizin belirlediğiniz</strong> kurumsal arşive (kendi Google hesabınızın Sheets/Drive alanı) gönderir. Uygulama kendi sunucusuna veri göndermez, reklam ağı veya analitik aracı içermez, verilerinizi üçüncü kişilerle paylaşmaz.</p>
+    <div class="ozet">
+      <div><b>Sunucu</b>Yok — veri cihazda kalır</div>
+      <div><b>Reklam / Analitik</b>Yok</div>
+      <div><b>Üçüncü taraf</b>Veri satışı ve paylaşımı yok</div>
+      <div><b>Arşive gönderim</b>İsteğe bağlı, sizin kontrolünüzde</div>
+    </div>
+  </section>
+
+  <section class="kart">
+    <h2>1. İşlenen veriler</h2>
+    <table>
+      <thead>
+        <tr><th>Veri</th><th>Amaç</th><th>Nerede işlenir</th><th>Saklama</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Taradığınız belge görüntüleri ve PDF'ler</td><td>tarama, arşiv, dışa aktarma</td><td>cihaz; gönderirseniz kendi Drive'ınız</td><td>siz silene kadar</td></tr>
+        <tr><td>OCR ile çıkarılan metin</td><td>belge içi arama, form alanı doldurma</td><td>cihaz</td><td>belgeyle birlikte</td></tr>
+        <tr><td>İmza görüntüsü ve imza sahibi adı/unvanı</td><td>onay kaydı</td><td>cihaz; gönderirseniz kendi Drive'ınız</td><td>siz silene kadar</td></tr>
+        <tr><td>Form cevapları (uygun/uygunsuz işaretleri)</td><td>İSG kayıt ve raporlama</td><td>cihaz; gönderirseniz kendi Sheets'iniz</td><td>siz silene kadar</td></tr>
+        <tr><td>Cihaz kimliği (rastgele üretilmiş kod)</td><td>hangi cihazın gönderdiğini ayırt etmek</td><td>yalnızca arşive gönderimde</td><td>arşivden silinene kadar</td></tr>
+        <tr><td>Uygulama ayarları, PIN</td><td>kilit ve tercihler</td><td>yalnızca cihazda</td><td>uygulama kaldırılana kadar</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Kamera</strong> yalnızca belge taramak için, <strong>biyometri/PIN</strong> yalnızca uygulamayı kilitlemek için kullanılır. Bu veriler cihazdan çıkmaz, sunucuya gönderilmez.</p>
+  </section>
+
+  <section class="kart">
+    <h2>2. Verilerin aktarıldığı yer</h2>
+    <p>Tek aktarım noktası, <strong>sizin yapılandırdığınız kurumsal arşivdir</strong>: Google Apps Script web uygulaması üzerinden kendi Google hesabınızın Google Sheets ve Google Drive alanı. Bu aktarım HTTPS ile şifreli yapılır ve yalnızca kurumunuzun arşiv anahtarını (TOKEN) bilen cihazlar tarafından başlatılabilir. Arşive gönderim <strong>isteğe bağlıdır</strong>; kapatıldığında hiçbir veri cihazdan çıkmaz.</p>
+    <div class="kutu">Veriler reklam, analitik, veri simsarları veya başka üçüncü taraflarla <strong>paylaşılmaz, satılmaz</strong>.</div>
+  </section>
+
+  <section class="kart">
+    <h2>3. İzinler ve gerekçeleri</h2>
+    <ul>
+      <li><strong>Kamera</strong> — belge tarama</li>
+      <li><strong>Fotoğraf/galeri erişimi</strong> — mevcut görselleri içe aktarma</li>
+      <li><strong>Biyometrik donanım</strong> — uygulama kilidi (parmak izi/yüz)</li>
+      <li><strong>İnternet</strong> — kurumsal arşive gönderim, paylaşım bağlantısı</li>
+      <li><strong>Yazdırma</strong> — sistem yazdırma servisi</li>
+    </ul>
+  </section>
+
+  <section class="kart">
+    <h2>4. Güvenlik</h2>
+    <ul>
+      <li>Tüm ağ trafiği HTTPS üzerinden</li>
+      <li>Arşiv anahtarı cihazda saklanır, isteklerde başlık/gövde olarak gönderilir</li>
+      <li>İsteğe bağlı AES-256 şifreli kasa ve PIN/biyometrik kilit</li>
+      <li>Belge bütünlüğü SHA-256 özetiyle izlenir; değişiklik tespit edilirse uyarı verilir</li>
+    </ul>
+    <div class="uyari">Hiçbir sistem %100 güvenli değildir; cihaz kaybı durumunda uzaktan silme veya cihaz şifresi kullanmanız önerilir.</div>
+  </section>
+
+  <section class="kart">
+    <h2>5. Saklama ve silme</h2>
+    <p>Belgeler cihazda ve (gönderdiyseniz) kendi Drive/Sheets hesabınızda durur. Silmek için: uygulamada belgeyi silin, Drive'daki <code>İsgScanner Arşiv</code> klasörünü ve ilgili Sheets satırlarını silin, ya da uygulamayı kaldırın. Talebinizi <span class="doldur">samil.yildirim@proton.me</span> adresine iletebilirsiniz; kurum arşivindeki kayıtlar için kurumunuzun veri saklama politikası geçerlidir.</p>
+  </section>
+
+  <section class="kart">
+    <h2>6. Çocukların verileri</h2>
+    <p>Uygulama çocuklara yönelik değildir ve 18 yaş altı kullanıcılardan bilerek veri toplamaz.</p>
+  </section>
+
+  <section class="kart">
+    <h2>7. Dijital imza hakkında</h2>
+    <p>Uygulamadaki el yazısı imza ve onay damgası, 5070 sayılı Elektronik İmza Kanunu kapsamında <strong>nitelikli elektronik imza</strong> yerine geçmez; kurum içi onay ve iz kaydı amacıyla kullanılır.</p>
+  </section>
+
+  <section class="kart">
+    <h2>8. Değişiklikler</h2>
+    <p>Bu politika güncellenirse "Son güncelleme" tarihi değişir; önemli değişiklikler uygulama içinde duyurulur.</p>
+  </section>
+
+  <section class="kart">
+    <h2>9. İletişim</h2>
+    <div class="kunye">
+      <div><span>Veri sorumlusu</span><span class="doldur">Sy Digital Inc.</span></div>
+      <div><span>Adres</span><span class="doldur">Türkiye</span></div>
+      <div><span>E-posta</span><span class="doldur">samil.yildirim@proton.me</span></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  İsgScanner · İSG Belge Tarayıcı · Bu sayfa uygulamanın resmî gizlilik politikasıdır.
+</footer>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a684046d0cbe4f70',t:'MTc5Njk4NzE1OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a684046d0cbe4f70',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
